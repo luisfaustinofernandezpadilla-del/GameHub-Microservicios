@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>GameHub Ranking</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="header">
+<h1>🎮 GameHub</h1>
+<p>Plataforma de juegos con microservicios</p>
+</div>
+
+
+<div class="contenedor">
+
+<div class="card">
+<h2>Jugador</h2>
+
+<input id="usuario" placeholder="Nombre jugador">
+
+<button onclick="guardarJugador()">
+Ingresar
+</button>
+
+<p id="mensaje"></p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Selecciona juego</h2>
+
+<button class="juego" onclick="jugar('Memoria Visual')">
+🧠 Memoria Visual
+</button>
+
+<button class="juego" onclick="jugar('Adivina Numero')">
+🎯 Adivina Número
+</button>
+
+
+<button class="juego" onclick="jugar('Rompecabezas')">
+🧩 Rompecabezas
+</button>
+
+
+<button class="juego" onclick="jugar('Quiz Visual')">
+❓ Quiz Visual
+</button>
+
+
+</div>
+
+
+<div class="card">
+
+<h2 id="titulo">
+Juego seleccionado
+</h2>
+
+<button onclick="ganar()">
+🏆 Completar Juego +100 puntos
+</button>
+
+<p id="resultado"></p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>Ranking</h2>
+
+<button onclick="verRanking()">
+Actualizar Ranking
+</button>
+
+<div id="ranking"></div>
+
+</div>
+
+</div>
+
+
+<script src="app.js"></script>
+
+</body>
+</html>

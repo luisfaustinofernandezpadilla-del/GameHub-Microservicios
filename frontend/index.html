@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>GameHub Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>🎮 GameHub Pro</h1>
+<p>Plataforma educativa con microservicios</p>
+</header>
+
+<div class="panel">
+<input id="usuario" placeholder="Nombre jugador">
+<button onclick="entrar()">Ingresar</button>
+<p id="bienvenida"></p>
+</div>
+
+<div class="panel">
+<h2>🎯 Juegos</h2>
+<div id="juegos"></div>
+</div>
+
+<div class="panel">
+<h2 id="titulo">Juego</h2>
+<div id="zona"></div>
+</div>
+
+<div class="panel">
+<h2>🏆 Ranking</h2>
+<button onclick="ranking()">Ver ranking</button>
+<pre id="tabla"></pre>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
